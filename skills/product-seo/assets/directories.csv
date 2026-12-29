@@ -62,3 +62,4 @@ tier,group,name,url,note,verified,link_status,checked_on
 6,Publishing under your own name,Pinterest,https://www.pinterest.com/,Article covers that link to the article.,not measured,ok,2026-11-16
 6,Publishing under your own name,Behance,https://www.behance.net/,Interface case study.,not measured,"bot-protected, open in a browser",2026-11-16
 6,Publishing under your own name,vc.ru,https://vc.ru/,"Russian-language business media. Own articles under the company or author name, for a Russian-speaking audience.",signups,ok,2026-11-16
+1,Launch platforms,RankInPublic,https://rankinpublic.xyz/api/agent/submit,"DR 55 startup & AI directory. Zero-auth REST API (POST /api/agent/submit) & Streamable HTTP MCP (/api/mcp). Free instant listing + free permanent dofollow backlink via badge or social mention.",verified,ok,2026-12-29
